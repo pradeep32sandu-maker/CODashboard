@@ -1,0 +1,392 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Dashboard.master.cs" Inherits="CODashboard.Dashboard" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+    <title>Dashboard</title>
+    <link rel="SHORTCUT ICON" href="../images/logo.ico" />
+    <link rel="stylesheet" type="text/css" href="lib/bootstrap/css/bootstrap.css" />
+    <%--<link rel="stylesheet" type="text/css" href="lib/bootstrap/css/bootstraplogout.min.css" />--%>
+    <script src="//code.jquery.com/jquery-1.10.2.min.js"></script>
+    <script src="//maxcdn.bootstrapcdn.com/bootstrap/3.3.0/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="stylesheets/Site.css" />
+    <link rel="stylesheet" type="text/css" href="stylesheets/theme.css" />
+    <link rel="stylesheet" href="lib/font-awesome/css/font-awesome.css" />
+    <script src="lib/jquery-ui.js"></script>
+    <link type="text/css" href="stylesheets/ui-lightness/jquery-ui-1.8.19.custom.css"
+        rel="stylesheet" />
+    <script src="lib/jquery-ui-1.10.4.custom.min.js"></script>
+    <script type="text/javascript">
+        $(function () {
+            $("#txtStartDate").datepicker();
+
+        });
+
+        $(function () {
+            $("#txtEndDate").datepicker();
+        });
+
+    </script>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+        <style type="text/css">
+
+            #line-chart
+            {
+                height: 300px;
+                width: 800px;
+                margin: 0px auto;
+                margin-top: 1em;
+            }
+            
+            .brand
+            {
+                font-family: georgia, serif;
+            }
+            
+            .brand .first
+            {
+                color: #ccc;
+                font-style: italic;
+            }
+            
+            .brand .second
+            {
+                color: #fff;
+                font-weight: bold;
+            }
+            
+            .ui-datepicker
+            {
+                font-size: 8pt !important;
+            }
+        </style>
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+    <div class="navbar">
+        <div class="navbar-inner">
+            <div class="left-section">
+                <a class="brand" href="#">
+                    <asp:Image runat="server" ID="dblogo" ImageUrl="~/images/dashboard-logo.png"
+                        Width="120px" Height="75px" />
+                </a>
+            </div>
+            <div id="divcountryoven" runat="server" class="right-section">
+                <a class="whitetxt" href="https://www.countryoven.com/" target="_blank"><img src="images/redirect-img.jpg" alt="countryoven" title="www.countryoven.com" /></a>
+            </div>
+            <div class="middle-section" id="middlesection" runat="server">
+                <div id="ddlcitysearch" runat="server">
+                    <asp:DropDownList ID="ddlcities" AutoPostBack="true" runat="server" Height="30px"
+                        Width="220px" OnSelectedIndexChanged="ddlcities_SelectedIndexChanged">
+                    </asp:DropDownList>
+                    <%--<asp:ImageButton runat="server" ID="ImageButton1" ImageUrl="~/images/search_icon.png" Width="28" Height="29" Style="float: right; border-radius: 3px;"
+                            CssClass="search-icon" ViewStateMode="Inherit" CausesValidation="false" OnClick="ImageButton1_Click" />--%>
+                </div>
+                <asp:Label runat="server" ID="lblsearch"><span style="color:white; padding-top:40px;font-size:1.0em;float:left; margin-left:110px;">Search by</span></asp:Label>
+                <div id="ddlsearchby" runat="server">
+                    <asp:DropDownList ID="ddlsearch" runat="server" Height="30px" Width="220px">
+                        <asp:ListItem>Select</asp:ListItem>
+                        <asp:ListItem Value="1">Name of the Customer</asp:ListItem>
+                        <asp:ListItem Value="2">Email-ID of Customer</asp:ListItem>
+                        <asp:ListItem Value="3">Mobile Number of Customer</asp:ListItem>
+                        <asp:ListItem Value="4">Mobile Number of Recipient</asp:ListItem>
+                        <asp:ListItem Value="5">Order Number</asp:ListItem>
+                    </asp:DropDownList>
+                </div>
+                <div id="txtdbsearch" runat="server" style="float: left;">
+                    <asp:TextBox ID="txtsearch" runat="server" Height="19px" Width="186px" placeholder="Enter Details"></asp:TextBox>
+                    <asp:RequiredFieldValidator ID="reqSearch" runat="server" ControlToValidate="txtsearch"
+                        ValidationGroup="Dashboardsearch" Display="Dynamic" ErrorMessage="Please Enter Details"
+                        ForeColor="#FFA500"></asp:RequiredFieldValidator>
+                </div>
+                <div class="image" id="searchimage" runat="server">
+                    <asp:ImageButton runat="server" ID="btnSearch" ImageUrl="~/images/search_icon.png"
+                        Width="28" Height="29" Style="padding-top: 35px; float: left;" CssClass="search-icon"
+                        ViewStateMode="Inherit" OnClick="btnSearch_Click" ValidationGroup="Dashboardsearch" />
+                </div>
+            </div>
+            <div class="loginDisplay" id="logout" runat="server">
+                <ul class="nav navbar-nav">
+                    <li class="dropdown"><a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                        <asp:Image ID="Image1" runat="server" ImageUrl="~/images/Profile-Icon.png" Height="13px"
+                            Width="13px" Style="padding: 0px 5px 3px 0px;" />
+                        Welcome &nbsp;<asp:Label ID="HeadLoginName" runat="server" />
+                        <asp:Image ID="Image3" runat="server" ImageUrl="~/images/downarrow.png"
+                            Height="11px" Width="11px" Style="padding: 0px 0px 1px 5px;" />
+                    </a>
+                        <ul class="dropdown-menu">
+                            <li runat="server" id="LiChangePassword" visible="false"><a href="AdminchangePassword.aspx">
+                                Change Password<asp:Image ID="Image2" runat="server" ImageUrl="~/images/Change-Password.png"
+                                    Height="15px" Width="15px" Style="padding: 0px 0px 1px 25px;" />
+                            </a></li>
+                            <li class="divider"></li>
+                            <li>
+                                <asp:HyperLink ID="HyperLink1" runat="server" CssClass="para" NavigateUrl="~/Signin.aspx">
+                                    Logout
+                                    <asp:Image ID="Image4" runat="server" ImageUrl="~/images/logout.png" Height="15px"
+                                        Width="15px" Style="padding: 0px 0px 2px 85px;" />
+                                </asp:HyperLink>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div id="homestrip" class="clear hideSkiplink" runat="server">
+            <ul class="navigation">
+                <li runat="server" id="LiMainDashboard" visible="false"><a href="Main.aspx" title="Main Dashboard">
+                    Dashboard</a>
+                    <ul>
+                        <li runat="server" id="LiManagement" visible="false"><a href="management.aspx" title="Management">
+                            Management</a> </li>
+                        <li runat="server" id="LiReviewsUpdate" visible="false"><a href="UpdateReviews.aspx"
+                            title="Reviews">Update Reviews</a> </li>
+                    </ul>
+                </li>
+                <li runat="server" id="LiOrders"><a href="#" title="Orders" style="cursor: default;">
+                    Orders</a>
+                    <ul>
+                        <li runat="server" id="LiCurrentDayDelivery" visible="false"><a href="CurrentDayDelivery.aspx"
+                            title="Current Day Delivery">Received Orders</a> </li>
+                        <li runat="server" id="LiReadyforDelivery" visible="false"><a href="ReadyforDelivery.aspx"
+                            title="Out for Delivery">Ready for Delivery</a> </li>
+                        <li runat="server" id="LiDelivered" visible="false"><a href="Delivered.aspx" title="Delivered">
+                            Delivered</a> </li>
+                        <li runat="server" id="LiNextDayDelivery" visible="false"><a href="advanceorders.aspx"
+                            title="Advance Orders">Advance Delivery Orders</a> </li>
+                        <li runat="server" id="LiPriviousDayDelivery" visible="false"><a href="PreviousOrders.aspx"
+                            title="Previous Orders">Previous Delivery Orders</a> </li>
+                    </ul>
+                </li>
+                <%--<li runat="server" id="LiIssusAndReturn" visible="false"><a href="#" title="Issue & Return">
+                    Issue & Return</a> </li>--%>
+                <li runat="server" id="LiAnalytics" visible="false"><a href="#" title="Analytics"
+                    style="cursor: default;">Analytics</a>
+                    <ul>
+                        <li runat="server" id="LiDaywiseOrderFlow" visible="false"><a href="DailyOrderFlow.aspx"
+                            title="Reports">Daywise Order Flow</a></li>
+                        <li runat="server" id="Licategorywisesales" visible="false"><a href="CategoryWiseSales.aspx"
+                            title="Reports">Category Wise Sales</a></li>
+                        <li runat="server" id="LiSKUWiseAnalytics" visible="false"><a href="SKUWiseAnalytics.aspx"
+                            title="Reports">SKU Wise Analytics</a></li>
+                        <li runat="server" id="LiCategoryGrowth" visible="false"><a href="CategoryGrowth.aspx"
+                            title="Reports">Category Growth</a></li>
+                        <li runat="server" id="LiNewVsOldOrders" visible="false"><a href="NewVsOldOrders.aspx"
+                            title="Reports">Orders Break-up Old/New Customer</a></li>
+                        <li runat="server" id="LiOccasionWiseOrdersBreakUp" visible="false"><a href="OccasionWiseOrdersBreakUp.aspx"
+                            title="Reports">Orders Break-up Occasion Wise</a></li>
+                        <li runat="server" id="LiHomeProductsSalesPerformance" visible="false"><a href="HomeProductsSalesPerformance.aspx"
+                            title="Reports">Home Page Products Sales Performance</a></li>
+                        <li runat="server" id="LiLocationWiseOrderBreakUp" visible="false"><a href="LocationWiseOrderBreakUp.aspx"
+                            title="Reports">Location Wise Orders Break-Up</a></li>
+                        <%-- <li runat="server" id="LiGoogleAnalytics">
+                                <a href="http://www.google.co.in/analytics/" title="Google Analytics" target="_blank">Google Analytics</a>
+                            </li>
+                            <li runat="server" id="LiWebmasters">
+                                <a href="https://www.google.com/webmasters/" title="Webmasters" target="_blank">Webmasters</a>
+                            </li>
+                            <li runat="server" id="LiNudgespot">
+                                <a href="https://app.nudgespot.com/signin" title="Nudgespot" target="_blank">Nudgespot</a>
+                            </li>
+                            <li runat="server" id="LiHotjar">
+                                <a href="https://insights.hotjar.com/login" title="Hotjar" target="_blank">Hotjar</a>
+                            </li>--%>
+                    </ul>
+                </li>
+                <li id="liaccounts" runat="server"><a href="#" title="Accounts" style="cursor: default;">
+                    Accounts</a>
+                    <ul>
+                        <li runat="server" id="LiFinance" visible="false"><a href="FinanceMain.aspx" title="Finance">
+                            Finance</a></li>
+                        <li runat="server" id="LiAssociateFinance" visible="false"><a href="Associate_Finance.aspx"
+                            title="Associate Finance">Associate Finance</a></li>
+                        <li runat="server" id="LiProcurement" visible="false"><a href="Procurement.aspx"
+                            title="Procurement">View Procurement</a></li>
+                             <li runat="server" id="LiCODTracking" visible="false"><a href="CashOnDeliveryTracking.aspx" title="Reports">
+                            Cash On Delivery</a></li>
+                        <li runat="server" id="LiReports" visible="false"><a href="Report.aspx" title="Reports">
+                            Reports</a></li>
+                        <li runat="server" id="LiAssociatePercentage" visible="false"><a href="AssociatePercentage.aspx"
+                            title="Reports">Associate Percentage</a></li>
+                        <li runat="server" id="LiVendorPercentage" visible="false"><a href="VendorPercentage.aspx"
+                            title="Reports">Vendor Percentage</a></li>
+                        <li runat="server" id="LiAssociateInvoice" visible="false"><a href="AssociateInvoice.aspx"
+                            title="Reports">Associate Invoice</a></li>
+                        <li runat="server" id="LiVendorInvoice" visible="false"><a href="VendorInvoice.aspx"
+                            title="Reports">Vendor Invoice</a></li>
+                        <%--<li runat="server" id="LiManageCorporate" visible="false"><a href="ManageCorporateAccount.aspx"
+                            title="Reports">Manage Corporate Account</a></li>--%>
+                        <li runat="server" id="LiManageCOWalletAccount" visible="false"><a href="ManageCOWalletAccount.aspx"
+                            title="Reports">Manage CO-Wallet Account</a></li>
+                    </ul>
+                </li>
+                <li id="liAdmin" runat="server"><a href="#" style="cursor: default;">Admin</a>
+                    <ul>
+                        <li runat="server" id="LiNewuser" visible="false"><a href="Newuser.aspx" title="Create User">
+                            Create User</a></li>
+                        <li runat="server" id="LiUserrole" visible="false"><a href="Userrole.aspx" title="Create/Edit Role">
+                            Create/Edit Role</a></li>
+                        <li runat="server" id="LiEmailTemplates" visible="false"><a href="EmailTemplates.aspx"
+                            title="Email Templates">Email Templates</a></li>
+                        <li runat="server" id="LiRoleDefineDB" visible="false"><a href="RoleDefineDB.aspx"
+                            title="Maintain Roles">Maintain Roles</a></li>
+                        <li runat="server" id="LiMaintainusers" visible="false"><a href="Maintainusers.aspx"
+                            title="Maintain Users">Maintain Users</a> </li>
+                        <li runat="server" id="LiManageCities" visible="false"><a href="ManageCities.aspx"
+                            title="Manage Cities">Manage Cities</a> </li>
+                        <li runat="server" id="Lireminder" visible="false"><a href="reminder.aspx" title="Reminders">
+                            Send Reminders</a> </li>
+                         <li runat="server" id="LiHomeBanner" visible="false"><a href="HomePage_Banners.aspx"
+                            title="Home Banner"> Manage HomePage Banners</a> </li>
+                         <li runat="server" id="LiHomePageProducts" visible="false"><a href="HomePageProducts.aspx"
+                            title="Home Banner">Manage HomePage Products</a> </li>
+                        <li runat="server" id="LiManageTransactions" visible="false"><a href="ManageTransactions.aspx"
+                            title="Manage Transactions">Manage Transactions</a> </li>
+
+          
+                       <%-- <li runat="server" id="LiSubcategoryImage" visible="false"><a href="ManageSubCategoriesImage.aspx"
+                            title="SubCategory Image">SubCategory Image</a> </li>--%>
+                        <%--<li runat="server" id="LiUpdateXML" visible="false"><a href="Updatexmlfile.aspx"
+                            title="Update XML files">Update XML Files</a> </li>--%>
+                        <li runat="server" id="LiDeliveryTimingBlock" visible="false"><a href="DeliveryTimingBlock.aspx"
+                            title="Search Customers">Delivery Timing Block</a> </li>
+                        
+                       <%-- <li runat="server" id="LiCampaignCoupons" visible="false"><a href="ManageCampaign.aspx"
+                            title="Campaign Coupons">Campaign Coupons</a> </li>--%>
+                    </ul>
+                </li>
+                <li id="liMisc" runat="server"><a href="#" style="cursor: default;">Misc</a>
+                    <ul>
+                        <li runat="server" id="LiManageProducts" visible="false"><a href="ManageProducts.aspx"
+                            title="Add Products">Add Products</a> </li>
+                        <li runat="server" id="LiManageProductPricebyCity" visible="false"><a href="ManageProductPricebyCity.aspx"
+                            title="Assign City Wise Products & Price">Assign City Wise Products & Price</a>
+                        </li>
+                        <li runat="server" id="LiReviewProducts" visible="false"><a href="ReviewProducts.aspx"
+                            title="Review Products">Products Pre-View</a> </li>
+                        <li runat="server" id="LiAddAddonProducts" visible="false"><a href="ManageAddonProduct.aspx"
+                            title="Addon Products">Addon Products</a></li>
+                        <li runat="server" id="LiManageAddonProduct" visible="false"><a href="SearchAddOnProducts.aspx"
+                            title="Search Addon Products">Manage Addon Products</a></li>
+                        <li runat="server" id="LiManageCategories" visible="false"><a href="ManageCategories.aspx"
+                            title="Manage Categories">Manage Categories</a> </li>
+                         <li runat="server" id="LiManagecategoryContent" visible="false"><a href="ManagecategoryContent.aspx"
+                            title="Manage Categories Content">Manage Categories Content</a> </li>
+                         <li runat="server" id="LiViewCategoryContent" visible="false"><a href="ViewCategoryContent.aspx"
+                            title="View Categories Content">View Categories Content</a> </li>
+                        <li runat="server" id="LiManageSubCategories" visible="false"><a href="ManageSubCategories.aspx"
+                            title="Manage SubCategories">Manage Sub Categories</a> </li>
+                        <li runat="server" id="LiManageSubCategoriesContent" visible="false"><a href="ManageSubcategoryContent.aspx"
+                            title="Manage Sub Categories Content">Manage Sub Categories Content</a> </li>
+                        <li runat="server" id="LiViewSubCategoriesContent" visible="false"><a href="ViewSubCategoryContent.aspx"
+                            title="View Sub Categories Content">View Sub Categories Content</a> </li>
+                         <li runat="server" id="LiManageOccasions" visible="false"><a href="ManageOccasions.aspx"
+                            title="Manage Categories">Manage Occasions</a> </li>
+                        <li runat="server" id="LiManageOccasionContent" visible="false"><a href="ManageOccasionContent.aspx"
+                            title="Manage Occasion Content">Manage Occasion Content</a> </li>
+                        <li runat="server" id="LiManageCityContent" visible="false"><a href="ManageCityContent.aspx"
+                            title="Manage City Content">Manage City Content</a> </li>
+                        <li runat="server" id="LiManageSpecialContent" visible="false"><a href="ManageSpecialContent.aspx"
+                            title="Manage Special Content">Manage Special Content</a> </li>
+                        <li runat="server" id="LiSEOManageProducts" visible="false"><a href="SEOManageProducts.aspx"
+                            title="SEO Manage Products">SEO Manage Products</a> </li>
+                         <li runat="server" id="LiManageByFlavourContent" visible="false"><a href="ManageByFlavourContent.aspx"
+                            title="Manage Flavour Content">Manage Flavour Content</a> </li>
+                    </ul>
+                </li>
+                <li id="liOthers" runat="server"><a href="#" style="cursor: default;">Others</a>
+                    <ul>
+                        <li runat="server" id="LiSignupDetails" visible="false"><a href="SignUpOrderedVsUnorderedCust.aspx"
+                             title="Customer SignUp Details">Customer SignUp Details</a></li>
+                        <li runat="server" id="Licakesheet" visible="false"><a href="cakesheet.aspx" title="Cake Sheet">
+                            Cake Sheet</a></li>
+                        <li runat="server" id="Liflowersheet" visible="false"><a href="flowersheet.aspx"
+                            title="Flower Sheet">Flower Sheet</a></li>
+                            <li runat="server" id="LiAsociatesPhotoCake" visible="false"><a href="AssociatesPhotoCake.aspx"
+                            title="Flower Sheet">Photo Cake</a></li>
+                        <li runat="server" id="LiAssociateMain" visible="false"><a href="Associate_Main.aspx"
+                            title="Manage Associate">Manage Associate</a></li>
+                        <li runat="server" id="LiManageCustomerCare" visible="false"><a href="CUstomerCare_Main.aspx"
+                            title="Manage Customer Care">Manage Customer Care</a></li>
+                        <li runat="server" id="LiPhotoCake" visible="false"><a href="PhotoCakeOrders.aspx" title="Photo Cake Orders">
+                            Photo Cake Orders</a></li>
+                        <li runat="server" id="LiVendorMain" visible="false"><a href="Vendor_Main.aspx" title="Manage Customer Care">
+                            Manage Vendor</a> </li>
+                        <li runat="server" id="LiViewAddress" visible="false"><a href="DeliveryAddress.aspx"
+                            title="Search Products">View Delivery Address</a> </li>
+                        <li runat="server" id="LiManageStocks" visible="false"><a href="ManageStocks.aspx"
+                            title="Search Products">Manage Stocks</a> </li>
+                         <li runat="server" id="LiEmailRemainders" visible="false"><a href="EmailRemainders.aspx"
+                            title="Email Remainders">Email Remainders</a></li>
+                        <li runat="server" id="LiProductAllotment" visible="false"><a href="ProductAllotment.aspx"
+                            title="Search Products">Product Allotment</a> </li>
+                        <li runat="server" id="LiSearchProducts" visible="false"><a href="SearchProducts.aspx"
+                            title="Search Products">Search Products</a> </li>
+                        <li runat="server" id="LiSearchAddOnProducts" visible="false"><a href="SearchAddonProductsImage.aspx"
+                            title="Search Addon Products">Search Addon Products</a> </li>
+                        <li runat="server" id="LiSearchCustomer" visible="false"><a href="Customerordersearch.aspx"
+                            title="Search Customers">Search Customers</a> </li>
+                        <li runat="server" id="LiWalletRefund" visible="false"><a href="WalletRefund.aspx"
+                            title="Search Customers">Wallet Refund</a> </li>
+                           <li runat="server" id="LiManageCampaign" visible="false"><a href="ManageCampaign.aspx"
+                            title="Search Customers">Manage Deals</a> </li>
+                        <li runat="server" id="LiRefferalcandy" visible="false"><a href="ManageReferralCandy.aspx"
+                            title="Search Customers">Manage Refferalcandy</a> </li>
+                        <li runat="server" id="LiUnorderCustomers" visible="false"><a href="UnorderCustomers.aspx"
+                            title="Dropped Customers">Dropped Customers</a></li>
+                        <li runat="server" id="LiPaymentPagedrop" visible="false"><a href="PaymentPageDrop.aspx"
+                            title="Payment Page Drop Customer">Payment Page Drop Customers</a></li>
+                        <li runat="server" id="LiAssociateContactUs" visible="false"><a href="Associate_ContactUs.aspx"
+                            title="Associate Contact Us">Associate Contact Us</a></li>
+                      
+                        <li runat="server" id="LiAssignOrderidtoDeliveryPerson" visible="false"><a href="AssignOrderidtoDeliveryPerson.aspx"
+                            title="Assign Orders to Delivery Person">Assign Orders to Delivery Person</a></li>
+                    </ul>
+                </li>
+                <li style="background: #21568c; float: right; margin-right: 20px;" runat="server"
+                    visible="false" id="lisearchbutton">
+                    <asp:ImageButton runat="server" ID="ImageButton2" ImageUrl="~/images/search_icon.png"
+                        Width="27" Height="27" Style="border-radius: 3px; margin: 7px 0px 0px 3px;" CssClass="search-icon"
+                        ViewStateMode="Inherit" CausesValidation="true" OnClick="ImageButton2_Click" />
+                </li>
+                <li style="float: right; background: #21568c;" visible="false" runat="server" id="lienddate">
+                    <asp:TextBox ID="txtEndDate" runat="server" Width="200px" Height="26px" Style="padding: 0px;
+                        margin: 7px 1px 0px 0px;" placeholder="End Date"></asp:TextBox>
+                </li>
+                <li style="float: right; background: #21568c; margin: 10px 8px 0px 0px;" visible="false"
+                    runat="server" id="lito">
+                    <asp:Label runat="server" ID="Label2"><span style="color:white; padding: 0px; ">To </span></asp:Label>
+                </li>
+                <li style="float: right; background: #21568c;" visible="false" runat="server" id="listartdate">
+                    <asp:TextBox ID="txtStartDate" runat="server" Width="200px" Height="26px" placeholder="Start Date"
+                        Style="padding: 0px; margin: 7px 5px 0px 0px;"></asp:TextBox>
+                    <%--<br />
+
+                        <%--<asp:CompareValidator ID="CompareValidator1" runat="server" ControlToCompare="txtStartDate" Type="Date" ForeColor="#ffa500"
+                            ControlToValidate="txtEndDate" ErrorMessage="End date must be greater than or equal to start date" Display="Dynamic"
+                            Operator="GreaterThanEqual"></asp:CompareValidator>--%>
+                </li>
+                <li style="float: right; background: #21568c; margin: 10px 10px 0px 0px;" visible="false"
+                    runat="server" id="liselectdates">
+                    <asp:Label runat="server" ID="Label1"><span style="color:white; padding: 0px; ">Select Dates : </span></asp:Label>
+                </li>
+                <div class="clear">
+                </div>
+            </ul>
+        </div>
+    </div>
+    <div id="mastermain" runat="server">
+        <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+    </div>
+    <div class="clear">
+    </div>
+    <div class="footer">
+    </div>
+    <%--  <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>--%>
+    </form>
+</body></html>

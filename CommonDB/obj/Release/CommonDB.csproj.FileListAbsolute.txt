@@ -1,0 +1,35 @@
+E:\Working Projects\CountryOvenIndia\CommonDB\bin\Release\CommonDB.dll
+E:\Working Projects\CountryOvenIndia\CommonDB\bin\Release\CommonDB.pdb
+E:\Working Projects\CountryOvenIndia\CommonDB\obj\Release\CommonDB.csprojResolveAssemblyReference.cache
+E:\Working Projects\CountryOvenIndia\CommonDB\obj\Release\CommonDB.dll
+E:\Working Projects\CountryOvenIndia\CommonDB\obj\Release\CommonDB.pdb
+C:\Users\Lakshman K\Desktop\CountryOvenIndia\CommonDB\bin\Release\CommonDB.dll
+C:\Users\Lakshman K\Desktop\CountryOvenIndia\CommonDB\bin\Release\CommonDB.pdb
+C:\Users\Lakshman K\Desktop\CountryOvenIndia\CommonDB\obj\Release\CommonDB.csprojResolveAssemblyReference.cache
+C:\Users\Lakshman K\Desktop\CountryOvenIndia\CommonDB\obj\Release\CommonDB.dll
+C:\Users\Lakshman K\Desktop\CountryOvenIndia\CommonDB\obj\Release\CommonDB.pdb
+D:\Final Projects\Latest\CountryOvenIndia\CommonDB\bin\Release\CommonDB.dll
+D:\Final Projects\Latest\CountryOvenIndia\CommonDB\bin\Release\CommonDB.pdb
+D:\Final Projects\Latest\CountryOvenIndia\CommonDB\obj\Release\CommonDB.csprojResolveAssemblyReference.cache
+D:\Final Projects\Latest\CountryOvenIndia\CommonDB\obj\Release\CommonDB.dll
+D:\Final Projects\Latest\CountryOvenIndia\CommonDB\obj\Release\CommonDB.pdb
+E:\Final Projects\CountryOvenIndia\CommonDB\bin\Release\CommonDB.dll
+E:\Final Projects\CountryOvenIndia\CommonDB\bin\Release\CommonDB.pdb
+E:\Final Projects\CountryOvenIndia\CommonDB\obj\Release\CommonDB.csprojResolveAssemblyReference.cache
+E:\Final Projects\CountryOvenIndia\CommonDB\obj\Release\CommonDB.dll
+E:\Final Projects\CountryOvenIndia\CommonDB\obj\Release\CommonDB.pdb
+E:\Single solution\CountryOvenIndia\CommonDB\bin\Release\CommonDB.dll
+E:\Single solution\CountryOvenIndia\CommonDB\bin\Release\CommonDB.pdb
+E:\Single solution\CountryOvenIndia\CommonDB\obj\Release\CommonDB.csprojResolveAssemblyReference.cache
+E:\Single solution\CountryOvenIndia\CommonDB\obj\Release\CommonDB.dll
+E:\Single solution\CountryOvenIndia\CommonDB\obj\Release\CommonDB.pdb
+E:\Lakshman\CODashboard\CommonDB\bin\Release\CommonDB.dll
+E:\Lakshman\CODashboard\CommonDB\bin\Release\CommonDB.pdb
+E:\Lakshman\CODashboard\CommonDB\obj\Release\CommonDB.csprojResolveAssemblyReference.cache
+E:\Lakshman\CODashboard\CommonDB\obj\Release\CommonDB.dll
+E:\Lakshman\CODashboard\CommonDB\obj\Release\CommonDB.pdb
+D:\Working Projects\COMVC\Minor\CODashboard\CommonDB\bin\Release\CommonDB.dll
+D:\Working Projects\COMVC\Minor\CODashboard\CommonDB\bin\Release\CommonDB.pdb
+D:\Working Projects\COMVC\Minor\CODashboard\CommonDB\obj\Release\CommonDB.csprojResolveAssemblyReference.cache
+D:\Working Projects\COMVC\Minor\CODashboard\CommonDB\obj\Release\CommonDB.dll
+D:\Working Projects\COMVC\Minor\CODashboard\CommonDB\obj\Release\CommonDB.pdb

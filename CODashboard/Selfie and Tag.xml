@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+
+<ListItems>
+  <ListItem text="--SELECT--" value="0"></ListItem>
+  <ListItem text="Take a selfie, tag friends and post on fb" value="100"></ListItem>
+  <ListItem text="Filled Feedback form" value="30"></ListItem>
+
+</ListItems>

@@ -1,0 +1,79 @@
+E:\Working Projects\CountryOvenIndia\CommonDB\bin\Debug\CommonDB.dll
+E:\Working Projects\CountryOvenIndia\CommonDB\bin\Debug\CommonDB.pdb
+E:\Working Projects\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+E:\Working Projects\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.dll
+E:\Working Projects\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.pdb
+C:\Users\Lakshman K\Desktop\CountryOvenIndia\CommonDB\bin\Debug\CommonDB.dll
+C:\Users\Lakshman K\Desktop\CountryOvenIndia\CommonDB\bin\Debug\CommonDB.pdb
+C:\Users\Lakshman K\Desktop\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.dll
+C:\Users\Lakshman K\Desktop\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.pdb
+D:\Final Projects\Latest\CountryOvenIndia\CommonDB\bin\Debug\CommonDB.dll
+D:\Final Projects\Latest\CountryOvenIndia\CommonDB\bin\Debug\CommonDB.pdb
+D:\Final Projects\Latest\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.dll
+D:\Final Projects\Latest\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.pdb
+D:\Final Projects\Latest\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+E:\Final Projects\CountryOvenIndia\CommonDB\bin\Debug\CommonDB.dll
+E:\Final Projects\CountryOvenIndia\CommonDB\bin\Debug\CommonDB.pdb
+E:\Final Projects\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.dll
+E:\Final Projects\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.pdb
+E:\Final Projects\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+E:\Single solution\CountryOvenIndia\CommonDB\bin\Debug\CommonDB.dll
+E:\Single solution\CountryOvenIndia\CommonDB\bin\Debug\CommonDB.pdb
+E:\Single solution\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.dll
+E:\Single solution\CountryOvenIndia\CommonDB\obj\Debug\CommonDB.pdb
+E:\FINAL PROJECT\CountryOven\CommonDB\bin\Debug\CommonDB.dll
+E:\FINAL PROJECT\CountryOven\CommonDB\bin\Debug\CommonDB.pdb
+E:\FINAL PROJECT\CountryOven\CommonDB\obj\Debug\CommonDB.dll
+E:\FINAL PROJECT\CountryOven\CommonDB\obj\Debug\CommonDB.pdb
+E:\FINAL PROJECT\CountryOven\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+E:\COResponsive\CountryOven\CommonDB\bin\Debug\CommonDB.dll
+E:\COResponsive\CountryOven\CommonDB\bin\Debug\CommonDB.pdb
+E:\COResponsive\CountryOven\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+E:\COResponsive\CountryOven\CommonDB\obj\Debug\CommonDB.dll
+E:\COResponsive\CountryOven\CommonDB\obj\Debug\CommonDB.pdb
+E:\Final responsive\CountryOven\CommonDB\bin\Debug\CommonDB.dll
+E:\Final responsive\CountryOven\CommonDB\bin\Debug\CommonDB.pdb
+E:\Final responsive\CountryOven\CommonDB\obj\Debug\CommonDB.dll
+E:\Final responsive\CountryOven\CommonDB\obj\Debug\CommonDB.pdb
+E:\Final responsive\CountryOven\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+D:\SVN Working Place\CountryOven\CommonDB\bin\Debug\CommonDB.dll
+D:\SVN Working Place\CountryOven\CommonDB\bin\Debug\CommonDB.pdb
+D:\SVN Working Place\CountryOven\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+D:\SVN Working Place\CountryOven\CommonDB\obj\Debug\CommonDB.dll
+D:\SVN Working Place\CountryOven\CommonDB\obj\Debug\CommonDB.pdb
+E:\Responsive Working Projects\CountryOven\CommonDB\bin\Debug\CommonDB.dll
+E:\Responsive Working Projects\CountryOven\CommonDB\bin\Debug\CommonDB.pdb
+E:\Responsive Working Projects\CountryOven\CommonDB\obj\Debug\CommonDB.dll
+E:\Responsive Working Projects\CountryOven\CommonDB\obj\Debug\CommonDB.pdb
+E:\Responsive Working Projects\CountryOven\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+E:\Anirudhya working Project\CountryOven\CommonDB\bin\Debug\CommonDB.dll
+E:\Anirudhya working Project\CountryOven\CommonDB\bin\Debug\CommonDB.pdb
+E:\Anirudhya working Project\CountryOven\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+E:\Anirudhya working Project\CountryOven\CommonDB\obj\Debug\CommonDB.dll
+E:\Anirudhya working Project\CountryOven\CommonDB\obj\Debug\CommonDB.pdb
+E:\Lakshman\CODashboard\CommonDB\bin\Debug\CommonDB.dll
+E:\Lakshman\CODashboard\CommonDB\bin\Debug\CommonDB.pdb
+E:\Lakshman\CODashboard\CommonDB\obj\Debug\CommonDB.dll
+E:\Lakshman\CODashboard\CommonDB\obj\Debug\CommonDB.pdb
+E:\Lakshman\CODashboard\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+E:\Amulya Projects\Minor\CODashboard\CommonDB\bin\Debug\CommonDB.dll
+E:\Amulya Projects\Minor\CODashboard\CommonDB\bin\Debug\CommonDB.pdb
+E:\Amulya Projects\Minor\CODashboard\CommonDB\obj\Debug\CommonDB.csprojResolveAssemblyReference.cache
+E:\Amulya Projects\Minor\CODashboard\CommonDB\obj\Debug\CommonDB.dll
+E:\Amulya Projects\Minor\CODashboard\CommonDB\obj\Debug\CommonDB.pdb
+D:\Working Projects\COMVC\Minor\CODashboard\CommonDB\bin\Debug\CommonDB.dll
+D:\Working Projects\COMVC\Minor\CODashboard\CommonDB\bin\Debug\CommonDB.pdb
+D:\Working Projects\COMVC\Minor\CODashboard\CommonDB\obj\Debug\CommonDB.dll
+D:\Working Projects\COMVC\Minor\CODashboard\CommonDB\obj\Debug\CommonDB.pdb
+D:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\bin\Debug\CommonDB.dll
+D:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\bin\Debug\CommonDB.pdb
+D:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\obj\Debug\CommonDB.dll
+D:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\obj\Debug\CommonDB.pdb
+D:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\obj\Debug\CommonDB.csproj.AssemblyReference.cache
+D:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\obj\Debug\CommonDB.csproj.CoreCompileInputs.cache
+E:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\bin\Debug\CommonDB.dll
+E:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\bin\Debug\CommonDB.pdb
+E:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\obj\Debug\CommonDB.csproj.AssemblyReference.cache
+E:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\obj\Debug\CommonDB.csproj.CoreCompileInputs.cache
+E:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\obj\Debug\CommonDB.dll
+E:\Pradeep_Learnings\CODashboard-20240417T105157Z-001\CODashboard\CommonDB\obj\Debug\CommonDB.pdb

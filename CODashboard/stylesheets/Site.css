@@ -1,0 +1,427 @@
+﻿/* DEFAULTS
+----------------------------------------------------------*/
+
+body {
+    background: #b6b7bc;
+    font-size: .80em;
+    font-family: "Helvetica Neue", "Lucida Grande", "Segoe UI", Arial, Helvetica, Verdana, sans-serif;
+    margin: 0px;
+    padding: 0px;
+    color: #696969;
+}
+
+a:link, a:visited {
+    color: #004A80;
+}
+
+a:hover {
+    color: #002E62;
+    text-decoration: none;
+}
+
+a:active {
+    color: #034af3;
+}
+
+p {
+    margin-bottom: 10px;
+    line-height: 1.6em;
+}
+
+
+/* HEADINGS   
+----------------------------------------------------------*/
+
+h1, h2, h3, h4, h5, h6 {
+    font-size: 1.5em;
+    color: #666666;
+    text-transform: none;
+    font-weight: 200;
+    margin-bottom: 0px;
+}
+
+h1 {
+    font-size: 1.6em;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+h2 {
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+h3 {
+    font-size: 1.2em;
+}
+
+h4 {
+    font-size: 1.1em;
+}
+
+h5, h6 {
+    font-size: 1em;
+}
+
+/* this rule styles <h1> and <h2> tags that are the 
+first child of the left and right table columns */
+.rightColumn > h1, .rightColumn > h2, .leftColumn > h1, .leftColumn > h2 {
+    margin-top: 0px;
+}
+
+
+/* PRIMARY LAYOUT ELEMENTS   
+----------------------------------------------------------*/
+
+.page {
+    width: 960px;
+    background-color: #fff;
+    margin: 20px auto 0px auto;
+    border: 1px solid #496077;
+}
+
+.header {
+    position: relative;
+    margin: 0px;
+    padding: 0px;
+    background: #4b6c9e;
+    width: 100%;
+}
+
+    .header h1 {
+        font-weight: 700;
+        margin: 0px;
+        padding: 0px 0px 0px 20px;
+        color: #f9f9f9;
+        border: none;
+        line-height: 2em;
+        font-size: 2em;
+    }
+
+.main {
+    padding: 0px 12px;
+    margin: 12px 8px 8px 8px;
+    min-height: 420px;
+}
+
+.leftCol {
+    padding: 6px 0px;
+    margin: 12px 8px 8px 8px;
+    width: 200px;
+    min-height: 200px;
+}
+
+.footer {
+    color: #4e5766;
+    padding: 8px 0px 0px 0px;
+    margin: 0px auto;
+    text-align: center;
+    line-height: normal;
+}
+
+
+/* TAB MENU   
+----------------------------------------------------------*/
+
+div.hideSkiplink {
+    background-color: #21568c;
+    width: 100%;
+    border-top: 1px #002e62 solid;
+    border-bottom: 1px #002e62 solid;
+}
+
+div.menu {
+    padding: 4px 0px 4px 25px;
+}
+
+    div.menu ul {
+        list-style: none;
+        margin: 0px;
+        padding: 0px;
+        width: auto;
+    }
+
+        div.menu ul li a, div.menu ul li a:visited {
+            background-color: #465c71;
+            border: 1px #4e667d solid;
+            color: #dde4ec;
+            display: block;
+            line-height: 1.35em;
+            padding: 4px 20px;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+            div.menu ul li a:hover {
+                background-color: #bfcbd6;
+                color: #465c71;
+                text-decoration: none;
+            }
+
+            div.menu ul li a:active {
+                background-color: #465c71;
+                color: #cfdbe6;
+                text-decoration: none;
+            }
+
+/* FORM ELEMENTS   
+----------------------------------------------------------*/
+
+fieldset {
+    margin: 1em 0px;
+    padding: 1em;
+    border: 1px solid #ccc;
+}
+
+    fieldset p {
+        margin: 2px 10px 10px 10px;
+    }
+
+    fieldset.login label, fieldset.register label, fieldset.changePassword label {
+        display: block;
+    }
+
+    fieldset label.inline {
+        display: inline;
+    }
+
+legend {
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 0px 15px 0px 15px;
+}
+
+input.textEntry {
+    width: 320px;
+    border: 1px solid #ccc;
+}
+
+input.passwordEntry {
+    width: 320px;
+    border: 1px solid #ccc;
+}
+
+div.accountInfo {
+    width: 42%;
+    margin: 0 auto;
+    padding: 0;
+}
+
+/* MISC  
+----------------------------------------------------------*/
+
+.clear {
+    clear: both;
+}
+
+.title {
+    display: block;
+    float: left;
+    text-align: left;
+    width: auto;
+}
+
+.loginDisplay {
+    font-size: 1.1em;
+    display: block;
+    text-align: right;
+    padding: 30px 0px 0px 0px;
+    color: White;
+    /*width: 225px;*/
+    width: 20%;
+    float: right;
+    margin: 0px;
+}
+
+    .loginDisplay a:link {
+        /*color: white;*/
+    }
+
+    .loginDisplay a:visited {
+        /*color: white;*/
+    }
+
+    .loginDisplay a:hover {
+        color: white;
+    }
+
+.failureNotification {
+    font-size: 1.0em;
+    color: Red;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.bold {
+    font-weight: bold;
+}
+.whitetxt
+{
+    color:white !important;
+}
+.submitButton {
+    text-align: center;
+    padding-right: 0px;
+}
+
+.left-section {
+    /*width: 190px;*/
+    width: 12%;
+    float: left;
+    margin: 0px;
+    padding-left: 20px;
+}
+.right-section
+{
+    width: 30%;
+    float: right;
+    margin-top: 7px;
+    padding-right: 20px;
+}
+
+.middle-section {
+    width: auto;
+    margin-left: 50px;
+}
+
+
+    .middle-section #ddlcitysearch {
+        float: left;
+        margin-top: 35px;
+        Height: 20px;
+        /*Width: 252px;*/
+        Width: 20%;
+    }
+
+    .middle-section #ddlsearchby {
+        float: left;
+        margin-left: 10px;
+        margin-top: 35px;
+        Height: 20px;
+        /*Width: 200px;*/
+        Width: 15%;
+    }
+
+    .middle-section #txtdbsearch {
+        float: left;
+        margin-left: 35px;
+        margin-top: 35px;
+        Height: 20px;
+        /*Width: 200px;*/
+        Width: 15%;
+    }
+
+.navigation {
+    list-style: none;
+    padding: 0px 0px 0px 25px;
+    margin: 0;
+    background: #21568c;
+}
+
+    .navigation li {
+        float: left;
+    }
+
+        .navigation li:hover {
+            background: #012C5F;
+        }
+
+        /*.navigation li:first-child {
+  -webkit-border-radius: 5px 5px 0 0;
+  border-radius: 5px 0 0 5px;
+}*/
+
+        .navigation li a {
+            display: block;
+            padding: 0 20px;
+            text-decoration: none;
+            line-height: 40px;
+            color: #fff;
+        }
+
+    .navigation ul {
+        display: none;
+        position: absolute;
+        list-style: none;
+        margin-left: 0px;
+        padding: 0;
+        overflow: hidden;
+    }
+
+        .navigation ul li {
+            float: none;
+        }
+
+    .navigation li:hover > ul {
+        display: block;
+        background: #21568c;
+        border: solid 1px #002e62;
+        border-top: 0;
+        -webkit-border-radius: 0 0 2px 2px;
+        border-radius: 0 0 2px 2px;
+        -webkit-box-shadow: 0px 3px 3px 0px rgba(0, 0, 0, 0.25);
+        box-shadow: 0px 3px 3px 0px rgba(0, 0, 0, 0.25);
+    }
+
+        .navigation li:hover > ul li:hover {
+            -webkit-border-radius: 0 0 2px 2px;
+            border-radius: 0 0 2px 2px;
+        }
+
+    .navigation li li a:hover {
+        background: #002e62;
+    }
+
+    .navigation ul li:last-child a,
+    .navigation ul li:last-child a:hover {
+        -webkit-border-radius: 0 0 5px 5px;
+        border-radius: 0 0 5px 5px;
+    }
+
+.mastermain {
+    width: 100%;
+    padding: 0px;
+    margin: 0px;
+}
+
+.nav {
+    left: 50%;
+    margin-left: -150px;
+    position: absolute;
+}
+
+    .nav > li > a:hover, .nav > li > a:focus, .nav .open > a, .nav .open > a:hover, .nav .open > a:focus {
+        background: #fff;
+    }
+
+.dropdown {
+    width: 235px;
+}
+
+.dropdown ul.dropdown-menu {
+    border-radius: 4px;
+    /*box-shadow: none;*/
+    margin-left: 35px;
+    width: 188px;
+}
+
+    .dropdown ul.dropdown-menu:before {
+        content: "";
+        border-bottom: 8px solid #fff;
+        border-right: 8px solid transparent;
+        border-left: 8px solid transparent;
+        position: absolute;
+        top: -8px;
+        right: 16px;
+        z-index: 10;
+    }
+
+    .dropdown ul.dropdown-menu:after {
+        content: "";
+        /*border-bottom: 10px solid #ccc;*/
+        border-right: 10px solid transparent;
+        border-left: 10px solid transparent;
+        position: absolute;
+        top: -10px;
+        right: 16px;
+        z-index: 9;
+    }
